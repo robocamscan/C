@@ -1,0 +1,10 @@
+# Cam Robo Scan (GitHub Auto-Build)
+
+This repository contains the Cam Robo Scan Android app source (Kivy) with GitHub Actions workflow to build an APK automatically using Buildozer Docker.
+
+**Package name:** com.cam.robo.scan
+
+How to build:
+1. Commit files to the `main` branch.
+2. Go to Actions tab -> run the "Build Android APK" workflow (or push to main).
+3. After workflow completes, download the APK artifact (name: cam-robo-scan-apk).
